@@ -1,16 +1,16 @@
 # my-first-pr
 
-A sampl project to practise opening pull requests.
+A sample project to practise opening pull requests.
 
-## Instalation
+## Installation
 
-Clone the repo and run the folowing command:
+Clone the repo and run the following command:
 
 ```
-npm instal
+npm install
 ```
 
-## Uasge
+## Usage
 
 Run the app with:
 
